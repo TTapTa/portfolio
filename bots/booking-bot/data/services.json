@@ -1,0 +1,34 @@
+{
+  "services": [
+    {
+      "id": "manicure",
+      "title": "Маникюр",
+      "durationMinutes": 90,
+      "price": 2500
+    },
+    {
+      "id": "pedicure",
+      "title": "Педикюр",
+      "durationMinutes": 90,
+      "price": 3000
+    },
+    {
+      "id": "design",
+      "title": "Дизайн ногтей",
+      "durationMinutes": 30,
+      "price": 800
+    },
+    {
+      "id": "correction",
+      "title": "Коррекция / снятие",
+      "durationMinutes": 60,
+      "price": 1500
+    },
+    {
+      "id": "smxhhuami",
+      "title": "Массаж",
+      "price": 2000,
+      "durationMinutes": 30
+    }
+  ]
+}

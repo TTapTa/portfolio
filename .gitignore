@@ -1,0 +1,28 @@
+# Архивы и рабочие копии — не в репозиторий
+*.zip
+*.7z
+site/
+db/
+
+# Текст дипломной работы
+docs-diplom.*
+
+# Мобильное приложение: сборка и локальные настройки
+mobile/HealthyFood/**/build/
+mobile/HealthyFood/.gradle/
+mobile/HealthyFood/.idea/
+mobile/HealthyFood/captures/
+mobile/HealthyFood/local.properties
+mobile/HealthyFood/*.jks
+mobile/HealthyFood/*.keystore
+
+# Бот: секреты и живые данные
+bots/booking-bot/config.json
+bots/booking-bot/node_modules/
+bots/booking-bot/data/bookings.json
+
+# Разное
+screenshots/
+.DS_Store
+Thumbs.db
+*.log

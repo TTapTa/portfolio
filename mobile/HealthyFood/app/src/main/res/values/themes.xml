@@ -1,0 +1,12 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.HealthyFood" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorControlActivated">@color/iconTint</item>
+        <item name="colorPrimary">@color/green</item>
+        <item name="android:statusBarColor">@color/green</item>
+        <!-- Customize your light theme here. -->
+        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+    </style>
+
+    <style name="Theme.HealthyFood" parent="Base.Theme.HealthyFood" />
+</resources>

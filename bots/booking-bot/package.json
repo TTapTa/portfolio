@@ -1,0 +1,11 @@
+{
+  "name": "booking-bot",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Telegram-бот записи к мастеру: слоты, запись, напоминания, админка. Без зависимостей.",
+  "scripts": {
+    "start": "node src/bot.js",
+    "test": "node test/smoke.js"
+  }
+}

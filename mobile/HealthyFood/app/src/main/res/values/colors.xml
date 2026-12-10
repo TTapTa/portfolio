@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="green">#184121</color>
+    <color name="white">#FFFFFF</color>
+    <color name="side_nav_green">#184121</color>
+    <color name="homeBackground">#F5F7F6</color>
+    <color name="primaryText">#1F2933</color>
+    <color name="secondaryText">#6B7280</color>
+    <color name="iconTint">#4CAF50</color>
+    <color name="cardColor1">#E8F5E9</color>
+    <color name="cardColor2">#FAFAFA</color>
+    <color name="cardColor3">#4CAF50</color>
+    <color name="Vkgrup">#0078fc</color>
+    <color name="orange">#ff7f00</color>
+</resources>

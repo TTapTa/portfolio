@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">Полезное питание</string>
+
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+
+    <string name="nav_header_desc">Логотип приложения</string>
+    <string name="nav_header_title">Проект Полезное питание</string>
+    <string name="nav_header_subtitle">Полезное питание для поддержания здоровья</string>
+
+    <string name="nav_home">Полезное питание</string>
+    <string name="nav_recipes">Рецепты</string>
+    <string name="nav_calculator">Калькулятор калорий</string>
+    <string name="nav_product">Категории продуктов</string>
+    <string name="nav_favorites">Избранное</string>
+    <string name="nav_recommend">Рекомендации</string>
+    <string name="nav_information">Полезная информация</string>
+
+    <string-array name="activity_levels">
+        <item>Сидячий образ жизни</item>
+        <item>Лёгкая активность</item>
+        <item>Средняя активность</item>
+        <item>Высокая активность</item>
+        <item>Очень высокая активность</item>
+    </string-array>
+</resources>

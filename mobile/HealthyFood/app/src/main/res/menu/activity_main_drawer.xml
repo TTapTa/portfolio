@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_home"
+            android:icon="@drawable/home"
+            android:title="Главная" />
+        <item
+            android:id="@+id/nav_recipes"
+            android:icon="@drawable/recipes"
+            android:title="Рецепты" />
+        <item
+            android:id="@+id/nav_calculator"
+            android:icon="@drawable/calculator"
+            android:title="Калькулятор калорий" />
+        <item
+            android:id="@+id/nav_products"
+            android:icon="@drawable/product"
+            android:title="Продукты" />
+        <item
+            android:id="@+id/nav_favorites"
+            android:icon="@drawable/favourites"
+            android:title="Избранное" />
+        <item
+            android:id="@+id/nav_recommend"
+            android:icon="@drawable/recommend"
+            android:title="Рекомендации" />
+        <item
+            android:id="@+id/nav_information"
+            android:icon="@drawable/polez_information"
+            android:title="Полезная информация" />
+    </group>
+</menu>

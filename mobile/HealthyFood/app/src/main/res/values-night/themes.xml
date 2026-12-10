@@ -1,0 +1,10 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.HealthyFood" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorControlActivated">@color/iconTint</item>
+        <item name="colorPrimary">@color/green</item>
+        <item name="android:statusBarColor">@color/green</item>
+        <!-- Customize your dark theme here. -->
+        <!-- <item name="colorPrimary">@color/my_dark_primary</item> -->
+    </style>
+</resources>

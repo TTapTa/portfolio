@@ -23,6 +23,7 @@ bots/booking-bot/data/bookings.json
 
 # Разное
 screenshots/
+NOTES.local.md
 .DS_Store
 Thumbs.db
 *.log

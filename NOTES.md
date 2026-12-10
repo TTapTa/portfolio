@@ -2,6 +2,26 @@
 
 Файл-память: если контекст в чате сожмётся или сессия закроется — открываем это.
 
+## Публикация
+
+Репозиторий: https://github.com/TTapTa/portfolio (Public, ветка `main`).
+
+```bash
+cd portfolio
+git add -A
+git commit -m "что поменял"
+git push
+```
+
+Git установлен 10.12.2026 (`winget` не смог обновить источник — скачали установщик
+с github.com напрямую). Логин в GitHub сохранён через Git Credential Manager,
+повторно пароль не спросит.
+
+В репозиторий НЕ попадают (см. `.gitignore`): `site/`, `db/`, `screenshots/`,
+архивы `*.zip`, `docs-diplom.*`, `config.json`, `bookings.json`, `local.properties`,
+`*.jks`, мобильные `build/` и `.gradle/`. Размер репозитория — около 32 МБ.
+
+
 ## Что есть
 
 Дипломный проект (техникум, 2026): сайт на WordPress + Android-приложение на Kotlin,
@@ -47,7 +67,6 @@
 - `mobile/HealthyFood/local.properties`.
 
 ## Что дальше (план)
-
 1. [готово] Восстановить данные из дампа → статическое демо.
 2. [готово] Бот записи к мастеру: `bots/booking-bot` (Node.js, без зависимостей, 24 проверки логики).
 
